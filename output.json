@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Alice",
+    "age": "25",
+    "email": "alice@example.com",
+    "status": "active"
+  },
+  {
+    "name": "Bob",
+    "age": "30",
+    "email": "bob@example.com",
+    "status": "inactive"
+  },
+  {
+    "name": "Charlie",
+    "age": "35",
+    "email": "charlie@example.com",
+    "status": "active"
+  }
+]

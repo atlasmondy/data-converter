@@ -1,0 +1,4 @@
+name,age,email,status
+Alice,25,alice@example.com,active
+Bob,30,bob@example.com,inactive
+Charlie,35,charlie@example.com,active

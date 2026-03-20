@@ -1,0 +1,15 @@
+#!/bin/bash
+# Data Converter Skill 快捷入口
+# 调用 Python 脚本
+
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+PYTHON_SCRIPT="$SCRIPT_DIR/data_converter.py"
+
+# 检查 Python 脚本是否存在
+if [ ! -f "$PYTHON_SCRIPT" ]; then
+    echo "❌ 错误: Python 脚本不存在: $PYTHON_SCRIPT"
+    exit 1
+fi
+
+# 运行 Python 脚本
+python3 "$PYTHON_SCRIPT" "$@"
